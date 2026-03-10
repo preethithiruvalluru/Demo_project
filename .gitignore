@@ -1,0 +1,10 @@
+OracleXE.exe
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.class
+*.log
+backend/database/*.db
+backend/database/*.sqlite3
